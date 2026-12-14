@@ -19,30 +19,28 @@ Repository ini berisi kumpulan tugas, latihan, dan hasil praktikum mata kuliah *
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 🟣 P14 — Image Enhancement
-Fokus pada peningkatan kualitas citra, operasi aritmatika dan logika, transformasi Fourier, serta filtering domain frekuensi.
-
-**5 Modul Praktikum**
-
-[📂 Buka Praktikum P14 →](./P14/README.md)
-
+<td width="50%" valign="top" align="center">
+  <img src="assets/card-p14.svg" width="100%" alt="P14 Image Enhancement card">
+  <h3>🟣 P14 — Image Enhancement</h3>
+  <p>Fokus pada peningkatan kualitas citra, operasi aritmatika dan logika, transformasi Fourier, serta filtering domain frekuensi.</p>
+  <b>5 Modul Praktikum</b><br><br>
+  <a href="./P14/README.md">📂 Buka Praktikum P14 →</a>
 </td>
-<td width="50%" valign="top">
-
-### 🔵 P15 — Image Processing
-Fokus pada filtering spasial, pengolahan citra warna, ekstraksi fitur warna dan bentuk, serta morfologi citra.
-
-**5 Modul Praktikum**
-
-[📂 Buka Praktikum P15 →](./P15/README.md)
-
+<td width="50%" valign="top" align="center">
+  <img src="assets/card-p15.svg" width="100%" alt="P15 Image Processing card">
+  <h3>🔵 P15 — Image Processing</h3>
+  <p>Fokus pada filtering spasial, pengolahan citra warna, ekstraksi fitur warna dan bentuk, serta morfologi citra.</p>
+  <b>5 Modul Praktikum</b><br><br>
+  <a href="./P15/README.md">📂 Buka Praktikum P15 →</a>
 </td>
 </tr>
 </table>
 
-## 🧰 Tools & Libraries
+## 🧰 Technology Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,opencv,numpy,matplotlib,jupyter&theme=light" alt="Python, OpenCV, NumPy, Matplotlib and Jupyter">
+</p>
+
 | Tools | Kegunaan |
 |---|---|
 | [Python](https://www.python.org/) | Bahasa pemrograman pengolahan citra |
@@ -51,13 +49,17 @@ Fokus pada filtering spasial, pengolahan citra warna, ekstraksi fitur warna dan 
 | [NumPy](https://numpy.org/) | Operasi numerik dan array |
 | [Matplotlib](https://matplotlib.org/) | Visualisasi citra dan hasil pemrosesan |
 
+## 🧭 Learning Journey
+<p align="center"><img src="assets/roadmap-p14.svg" width="100%" alt="P14 learning path"></p>
+<p align="center"><img src="assets/roadmap-p15.svg" width="100%" alt="P15 learning path"></p>
+
 ## 📁 Struktur Repository
 ```text
 PCD_Praktikum/
 ├── assets/
-│   ├── banner-pcd.svg
-│   ├── banner-p14.svg
-│   └── banner-p15.svg
+│   ├── banner-*.svg
+│   ├── card-*.svg
+│   └── roadmap-*.svg
 ├── P14/
 │   ├── README.md
 │   └── 5 Jupyter Notebooks
