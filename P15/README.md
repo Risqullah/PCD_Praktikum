@@ -23,13 +23,16 @@ Folder ini berisi notebook hasil praktikum **Pengolahan Citra Digital periode P1
 | 04 | Ekstraksi Fitur Bentuk | Identifikasi karakteristik bentuk objek | [📓 Buka](./Modul4_EkstraksiFiturBentuk.ipynb) |
 | 05 | Image Morphology | Operasi morfologi pada citra digital | [📓 Buka](./Modul5_ImageMorphology.ipynb) |
 
+## 🧬 Alur Pembelajaran
+<p align="center"><img src="../assets/roadmap-p15.svg" width="100%" alt="P15 learning path"></p>
+
 ## 🧰 Tools & Libraries
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square">
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge">
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
 </p>
 
 ## ▶️ Cara Menjalankan
